@@ -18,7 +18,6 @@
 | Poscat | @poscat0x04 | [GitHub](https://github.com/poscat0x04/nixos-configuration) | |
 | wineee | @rewine | [GitHub](https://github.com/wineee/nixos-config) | |
 | 柑橘 | @whoa_whoa | [GitHub](https://github.com/uonr/mooncell) | home-manager 的配置[拆分到了这里](https://github.com/uonr/sweet-home) |
-| Vanilla | @My_Aim_Sucks | [GitHub](https://github.com/VergeDX/config-nixpkgs) | |
 | 中秋月 | @TsukiToHotaru | [GitHub](https://github.com/MidAutumnMoon/TaysiTsuki) | 纯手搓，没有使用当下流行的各种复杂框架，适合辅助理解 flakes 的本质 |
 | LC | @lc_fp | [GitHub](https://github.com/luochen1990/nixos-config) | 特点: 用一套命名规范区分不同类型的 nix 文件; 更新:  最新我已经将可复用部分提取出来,形成了可直接复用的单独项目: [flake-fhs](https://github.com/luochen1990/flake-fhs) |
 | ocfox | @ocfox | [GitHub](https://github.com/ocfox/nixos-config) | |
